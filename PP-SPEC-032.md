@@ -1,6 +1,6 @@
 # PP-SPEC-032: The Non-Blocking Requirement and the Valid-Proof Conditions
 
-- Status: Published (embargoed until 2026-10-31)
+- Status: Published
 - License: Apache License 2.0
 - DOI: 10.5281/zenodo.22939795
 - Supersedes: none
